@@ -88,7 +88,7 @@ Os resultados destacam a importância de acompanhar os hábitos dos estudantes e
 ## Como executar o projeto
 
 1. Acesse o notebook disponibilizado neste repositório.
-2. Abra o arquivo no Google Colab.
+2. Faça donwload do notebook.
 3. Execute as células na ordem apresentada.
 4. Certifique-se de que a base de dados esteja disponível na pasta `dados/`.
 
