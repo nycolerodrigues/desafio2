@@ -10,9 +10,9 @@ A base escolhida contém informações sobre alunos de um cursinho preparatório
 
 ## Integrantes
 
-- Grace Kelly
-- Nycole Costa
-- Viviane Gabriele
+- Grace Kelly Barros Araújo dos Santos
+- Nycole Maria Costa Rodrigues
+- Viviane Gabriele Castro Mesquita dos Santos
 
 ## Perguntas investigadas
 
